@@ -9,6 +9,10 @@
 1. Tried adding " "heroku-prebuild": "npm install --production=false"," so see if it deploys as Dev 
 1. Last try, going to delete the package.lock.json and see what happens
 
+Well it deployed ok, and everything looks nice until you actually go to the URL.  Then it breaks
+
+## https://velocity-component-tracker.herokuapp.com/
+
 
 
 
