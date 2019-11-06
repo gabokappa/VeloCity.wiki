@@ -15,6 +15,9 @@ One for tomorrow me thinks
 
 Ok so I couldn't go to bed with it broken.  I rearranged the build packs in the app to have node.js at the top, redeployed and it seems to have worked.
 
+1. There is no PG database on Heroku yet, so I'm running the pg:create and pg:migrate from the Heroku console... this doesn#t work....
+1. I've added Postgresql to the Heroku as an add on.  Now need to figure out how to add the database
+
 ## https://velocity-component-tracker.herokuapp.com/
 
 
