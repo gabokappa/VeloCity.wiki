@@ -13,6 +13,8 @@ Well it deployed ok, and everything looks nice until you actually go to the URL.
 
 One for tomorrow me thinks 
 
+Ok so I couldn't go to bed with it broken.  I rearranged the build packs in the app to have node.js at the top, redeployed and it seems to have worked.
+
 ## https://velocity-component-tracker.herokuapp.com/
 
 
