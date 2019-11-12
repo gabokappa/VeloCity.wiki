@@ -2,7 +2,7 @@
 
 ## Project Outline
 
-This Bike Component Tracking App was built as a final project of the 16 week [Makers Academy](https://makers.tech/become/makers-academy/) Junior Software development course in November 2018.  The aim of the project is to work as a team to build a full stack software application that both reinforces the learning of the course to date and demonstrates our skills as junior full stack devs.  The exact functionality and technical specifications of the App were down to us to decide.
+This Bike Component Tracking App was built as a final project of the 16 week [Makers Academy](https://makers.tech/become/makers-academy/) Junior Software development course in November 2019.  The aim of the project is to work as a team to build a full stack software application that both reinforces the learning of the course to date and demonstrates our skills as junior full stack devs.  The exact functionality and technical specifications of the App were down to us to decide.
 
 ## Team Cyclopath Composition
 
