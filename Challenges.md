@@ -1,0 +1,1 @@
+We realised on the first day that user authorisation will be an issue due to the fact that Strava required users consent to access data.  
